@@ -1,0 +1,215 @@
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(15, 23, 42, 0.6);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.modal-content {
+    width: 100%;
+    max-width: 500px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.modal-close-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 20px;
+    color: var(--text-muted);
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: var(--bg-color);
+    transition: all 0.2s;
+}
+
+.modal-close-btn:hover {
+    background-color: #E2E8F0;
+    color: var(--text-main);
+}
+
+.modal-title {
+    font-size: 24px;
+    margin: 0;
+}
+
+.modal-subtitle {
+    color: var(--text-muted);
+    font-size: 15px;
+    margin-top: -16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-label {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text-main);
+}
+
+.category-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.category-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 16px 8px;
+    border: 2px solid var(--border-color);
+    border-radius: var(--border-radius);
+    background-color: white;
+    color: var(--text-main);
+    font-weight: 500;
+    font-size: 13px;
+    transition: all 0.2s;
+}
+
+.category-btn .icon {
+    font-size: 24px;
+}
+
+.category-btn:hover {
+    border-color: #94A3B8;
+    background-color: var(--bg-color);
+}
+
+.category-btn.selected {
+    border-color: var(--primary-color);
+    background-color: #EFF6FF;
+    color: var(--primary-color);
+}
+
+.upload-options {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    border: 2px dashed var(--border-color);
+    border-radius: var(--border-radius);
+    padding: 32px;
+    background-color: #F8FAFC;
+}
+
+.hidden-input {
+    display: none;
+}
+
+.upload-btn-secondary {
+    padding: 12px 24px;
+    background-color: white;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    color: var(--text-main);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.2s;
+}
+
+.upload-btn-secondary:hover {
+    background-color: var(--bg-color);
+    border-color: #94A3B8;
+}
+
+.upload-divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.upload-divider::before,
+.upload-divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.upload-divider span {
+    padding: 0 10px;
+}
+
+.image-preview-container {
+    position: relative;
+    width: 100%;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    background: var(--bg-color);
+}
+
+.image-preview {
+    width: 100%;
+    max-height: 250px;
+    object-fit: contain;
+    display: block;
+}
+
+.remove-image-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: var(--alert-red);
+    font-weight: 600;
+    font-size: 13px;
+    padding: 6px 12px;
+    border-radius: 4px;
+    box-shadow: var(--shadow-sm);
+}
+
+.remove-image-btn:hover {
+    background-color: white;
+}
+
+.modal-actions {
+    margin-top: 8px;
+}
+
+.analyze-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: var(--primary-color);
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+    border-radius: var(--border-radius);
+    transition: background-color 0.2s;
+}
+
+.analyze-btn:hover:not(:disabled) {
+    background-color: var(--primary-hover);
+}
+
+.analyze-btn:disabled {
+    background-color: #94A3B8;
+    cursor: not-allowed;
+    opacity: 0.7;
+}

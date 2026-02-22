@@ -1,0 +1,163 @@
+.find-vet-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding-bottom: 2rem;
+}
+
+.find-vet-header {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    color: white;
+}
+
+.find-vet-header h2 {
+    color: white;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.find-vet-header p {
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.locate-btn {
+    background-color: white;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.locate-btn:hover {
+    background-color: #f1f5f9;
+}
+
+.vet-loading {
+    text-align: center;
+    padding: 4rem;
+    color: var(--text-muted);
+}
+
+.spinner {
+    font-size: 2rem;
+    display: inline-block;
+    margin-bottom: 1rem;
+    animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.vet-error,
+.vet-empty {
+    text-align: center;
+    padding: 3rem;
+}
+
+.vet-error .alert-icon {
+    font-size: 3rem;
+    color: var(--danger-color);
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.vet-empty .empty-icon {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 1rem;
+    opacity: 0.5;
+}
+
+.results-title {
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+
+.vets-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.vet-result-card {
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.vet-result-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.vet-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+    gap: 1rem;
+}
+
+.vet-card-header h4 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: var(--text-dark);
+    line-height: 1.4;
+}
+
+.distance-badge {
+    background-color: #e0f2fe;
+    color: var(--primary-dark);
+    padding: 0.25rem 0.5rem;
+    border-radius: 1rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.vet-card-body {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.vet-detail {
+    color: var(--text-body);
+    font-size: 0.9rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+.vet-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.map-btn {
+    text-decoration: none;
+    font-size: 0.9rem;
+    padding: 0.4rem 0.8rem;
+}
+
+.text-btn {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.text-btn:hover {
+    text-decoration: underline;
+}
